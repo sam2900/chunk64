@@ -332,9 +332,9 @@ creates an isolated installation there; this override must be an absolute path.
 The same variable selects an isolated installation for `uninstall.sh`; an
 installed uninstaller also remembers its installation root automatically.
 
-The suite runs with synthetic input in temporary directories. See
-[VALIDATION.md](VALIDATION.md) for tested Python versions and the status of
-native Windows Git Bash validation.
+The suite runs with synthetic input in temporary directories. All 41 tests
+passed on macOS with Python 3.13 and 3.14. Native Windows Git Bash and the
+Python 3.10 runtime still need execution checks.
 
 ## License
 
